@@ -26,4 +26,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: igoncalves010/lab-devops:latest, igoncalves010/lab-devops:${{ github.run_number }}
+          tags: igoncalves010/lab-devops:latest, igoncalves010/lab-devops:${{github.run_number}}
